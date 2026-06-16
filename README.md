@@ -1,38 +1,35 @@
-# 🍃 Two Leaves Tea — Premium Website Clone
+# Two Leaves Tea — Premium Website Clone
 
 A fully responsive, premium tea brand website inspired by [twoleavestea.com](https://www.twoleavestea.com). Built with pure **HTML**, **CSS**, and **JavaScript** — no frameworks, no dependencies.
 
-🌐 **Live Demo:** [twoleavestea-clone-iota.vercel.app](https://twoleavestea-clone-iota.vercel.app)
+ **Live Demo:** [twoleavestea-clone-iota.vercel.app](https://twoleavestea-clone-iota.vercel.app)
 
----
 
-## 📸 Preview
+## Preview
 
 > A stunning, modern e-commerce style website featuring a dark navy & gold color palette, smooth animations, and full interactivity.
 
----
 
 ## ✨ Features
 
-- 🎬 **Hero Section** — Full-screen image with parallax zoom animation
-- 📢 **Announcement Bar** — Dismissible promo banner
-- 🗂 **Sticky Navigation** — With mega dropdown menu & search overlay
-- 📱 **Mobile Hamburger Menu** — Smooth slide-in sidebar
-- 🎠 **Infinite Marquee Strip** — Scrolling tea categories ticker
-- 🃏 **Category Cards** — Hover zoom + ripple click effects
-- 🛍 **Product Grid** — Quick-add to cart, wishlist toggle, hover reveal
-- 📖 **Our Story Section** — Two-column layout with floating accent images
-- ♻️ **Sustainability Section** — Full-bleed background with animated counters
-- 💬 **Testimonials** — 3-column review cards
-- 🎁 **Gift Sets Section** — Split layout with floating badge card
-- 📧 **Newsletter Form** — With subscribe animation & success state
-- 📰 **Blog / Journal** — Featured + sidebar article grid
-- 🛒 **Cart Sidebar** — Slide-in cart with quantity controls & live totals
-- 🔔 **Toast Notifications** — Feedback on cart & wishlist actions
-- ⬆ **Back to Top Button** — Auto-appearing scroll button
-- 🎯 **Scroll Animations** — Intersection Observer fade-in effects
-
----
+-  **Hero Section** — Full-screen image with parallax zoom animation
+-  **Announcement Bar** — Dismissible promo banner
+-  **Sticky Navigation** — With mega dropdown menu & search overlay
+-  **Mobile Hamburger Menu** — Smooth slide-in sidebar
+-  **Infinite Marquee Strip** — Scrolling tea categories ticker
+-  **Category Cards** — Hover zoom + ripple click effects
+-  **Product Grid** — Quick-add to cart, wishlist toggle, hover reveal
+-  **Our Story Section** — Two-column layout with floating accent images
+-  **Sustainability Section** — Full-bleed background with animated counters
+-  **Testimonials** — 3-column review cards
+-  **Gift Sets Section** — Split layout with floating badge card
+-  **Newsletter Form** — With subscribe animation & success state
+-  **Blog / Journal** — Featured + sidebar article grid
+-  **Cart Sidebar** — Slide-in cart with quantity controls & live totals
+-  **Toast Notifications** — Feedback on cart & wishlist actions
+-  **Back to Top Button** — Auto-appearing scroll button
+-  **Scroll Animations** — Intersection Observer fade-in effects
+-  
 
 ## 🗂 Project Structure
 
@@ -53,7 +50,7 @@ twoleavestea-clone/
 
 ---
 
-## 🎨 Design System
+##  Design System
 
 | Token | Value |
 |-------|-------|
@@ -65,7 +62,7 @@ twoleavestea-clone/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Run Locally
 
@@ -86,7 +83,7 @@ Or simply open `index.html` directly in your browser.
 
 ---
 
-## 📦 Tech Stack
+##  Tech Stack
 
 | Technology | Usage |
 |------------|-------|
@@ -98,7 +95,7 @@ Or simply open `index.html` directly in your browser.
 
 ---
 
-## 📱 Responsive Breakpoints
+##  Responsive Breakpoints
 
 | Breakpoint | Layout |
 |------------|--------|
@@ -109,7 +106,7 @@ Or simply open `index.html` directly in your browser.
 
 ---
 
-## 🌐 Deployment
+##  Deployment
 
 Deployed on **Vercel** for instant global CDN delivery.
 
@@ -120,7 +117,7 @@ vercel --prod
 
 ---
 
-## 🙌 Author
+##  Author
 
 **Navya** — [@ninjanavya](https://github.com/ninjanavya)
 
