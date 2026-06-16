@@ -1,4 +1,4 @@
-# Two Leaves Tea — Premium Website Clone
+# Two Leaves Tea 
 
 A fully responsive, premium tea brand website inspired by [twoleavestea.com](https://www.twoleavestea.com). Built with pure **HTML**, **CSS**, and **JavaScript** — no frameworks, no dependencies.
 
