@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#1a1a3e" />
+  <title>Two Leaves Tea — Premium Artisan Tea</title>
+  <meta name="description" content="Discover the finest artisan teas from around the world. Premium whole leaf teas, carefully sourced and expertly blended for an extraordinary experience." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Inter:wght@300;400;500;600&family=DM+Serif+Display:ital@0;1&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Announcement Banner -->
+  <div class="announcement-bar" id="announcementBar">
+    <div class="announcement-content">
+      <span>🍃 Free shipping on orders over $50 &nbsp;|&nbsp; Use code <strong>TEATIME</strong> for 15% off your first order 🍃</span>
+    </div>
+    <button class="announcement-close" id="announceBtnClose" aria-label="Close announcement">✕</button>
+  </div>
+
+  <!-- Navigation -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar">
+      <div class="nav-left">
+        <button class="hamburger" id="hamburgerBtn" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="#shop">Shop</a>
+            <div class="mega-menu">
+              <div class="mega-menu-inner">
+                <div class="mega-col">
+                  <h4>By Type</h4>
+                  <a href="#">Green Tea</a>
+                  <a href="#">Black Tea</a>
+                  <a href="#">Herbal Tea</a>
+                  <a href="#">Oolong Tea</a>
+                  <a href="#">White Tea</a>
+                  <a href="#">Matcha</a>
+                </div>
+                <div class="mega-col">
+                  <h4>Collections</h4>
+                  <a href="#">Best Sellers</a>
+                  <a href="#">New Arrivals</a>
+                  <a href="#">Seasonal Blends</a>
+                  <a href="#">Gift Sets</a>
+                  <a href="#">Organic Teas</a>
+                </div>
+                <div class="mega-col">
+                  <h4>Featured</h4>
+                  <a href="#">Morning Ritual</a>
+                  <a href="#">Wellness Collection</a>
+                  <a href="#">Chai Collection</a>
+                  <a href="#">Pyramid Sachets</a>
+                </div>
+              </div>
+            </div>
+          </li>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#sustainability">Sustainability</a></li>
+          <li><a href="#blog">Journal</a></li>
+        </ul>
+      </div>
+
+      <div class="nav-logo">
+        <a href="/" class="logo-link">
+          <div class="logo-icon">🍃</div>
+          <div class="logo-text">
+            <span class="logo-title">Two Leaves</span>
+            <span class="logo-sub">& a bud tea</span>
+          </div>
+        </a>
+      </div>
+
+      <div class="nav-right">
+        <button class="nav-icon-btn" id="searchBtn" aria-label="Search">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <button class="nav-icon-btn" aria-label="Account">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </button>
+        <button class="nav-icon-btn cart-btn" aria-label="Cart">
+          <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-count">3</span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Search Bar -->
+    <div class="search-overlay" id="searchOverlay">
+      <div class="search-container">
+        <input type="text" id="searchInput" placeholder="Search for teas, blends, accessories..." class="search-input" />
+        <button class="search-close" id="searchClose" aria-label="Close search">✕</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="mobile-menu-inner">
+      <a href="#shop">Shop All Teas</a>
+      <a href="#">Green Tea</a>
+      <a href="#">Black Tea</a>
+      <a href="#">Herbal Tea</a>
+      <a href="#">Oolong Tea</a>
+      <a href="#">Gift Sets</a>
+      <a href="#story">Our Story</a>
+      <a href="#sustainability">Sustainability</a>
+      <a href="#blog">Journal</a>
+    </div>
+  </div>
+  <div class="mobile-overlay" id="mobileOverlay"></div>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+      <div class="hero-media">
+        <img src="hero.png" alt="Premium artisan tea" class="hero-bg-img" />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="hero-content">
+        <div class="hero-eyebrow">Discover the Art of Tea</div>
+        <h1 class="hero-headline">Grown with<br><em>Nature's Finest</em><br>Crafted for You</h1>
+        <p class="hero-subtext">Whole leaf teas, ethically sourced from the world's most prestigious gardens. Experience the difference of true quality.</p>
+        <div class="hero-actions">
+          <a href="#shop" class="btn btn-primary">Shop Our Teas</a>
+          <a href="#story" class="btn btn-ghost">Our Story</a>
+        </div>
+        <div class="hero-badges">
+          <div class="badge"><span class="badge-icon">🌿</span><span>100% Organic</span></div>
+          <div class="badge"><span class="badge-icon">♻️</span><span>Eco Packaging</span></div>
+          <div class="badge"><span class="badge-icon">🌍</span><span>Ethically Sourced</span></div>
+        </div>
+      </div>
+      <div class="hero-scroll-indicator">
+        <div class="scroll-line"></div>
+        <span>Scroll</span>
+      </div>
+    </section>
+
+    <!-- Marquee Strip -->
+    <div class="marquee-section">
+      <div class="marquee-track">
+        <div class="marquee-content">
+          <span>🍃 Green Tea</span>
+          <span>✦</span>
+          <span>🫖 Black Tea</span>
+          <span>✦</span>
+          <span>🌸 Herbal Blends</span>
+          <span>✦</span>
+          <span>🍵 Matcha</span>
+          <span>✦</span>
+          <span>🌿 Oolong</span>
+          <span>✦</span>
+          <span>🤍 White Tea</span>
+          <span>✦</span>
+          <span>🎁 Gift Sets</span>
+          <span>✦</span>
+          <span>🌺 Chai Collection</span>
+          <span>✦</span>
+          <span>🍃 Green Tea</span>
+          <span>✦</span>
+          <span>🫖 Black Tea</span>
+          <span>✦</span>
+          <span>🌸 Herbal Blends</span>
+          <span>✦</span>
+          <span>🍵 Matcha</span>
+          <span>✦</span>
+          <span>🌿 Oolong</span>
+          <span>✦</span>
+          <span>🤍 White Tea</span>
+          <span>✦</span>
+          <span>🎁 Gift Sets</span>
+          <span>✦</span>
+          <span>🌺 Chai Collection</span>
+          <span>✦</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Featured Categories -->
+    <section class="categories" id="shop">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">Our Collections</div>
+          <h2 class="section-title">Explore Our World of Tea</h2>
+          <p class="section-desc">From the misty mountains of Darjeeling to the ancient gardens of Japan, every cup tells a story.</p>
+        </div>
+        <div class="categories-grid">
+          <div class="cat-card cat-card--large" data-aos="fade-up">
+            <div class="cat-card-media">
+              <img src="lifestyle.png" alt="Morning ritual teas" />
+              <div class="cat-card-overlay"></div>
+            </div>
+            <div class="cat-card-body">
+              <span class="cat-tag">Most Popular</span>
+              <h3>Morning Ritual</h3>
+              <p>Start your day with intention</p>
+              <a href="#" class="cat-link">Shop Now →</a>
+            </div>
+          </div>
+          <div class="cat-card" data-aos="fade-up" data-aos-delay="100">
+            <div class="cat-card-media">
+              <img src="collection.png" alt="Tea collection" />
+              <div class="cat-card-overlay"></div>
+            </div>
+            <div class="cat-card-body">
+              <span class="cat-tag">New</span>
+              <h3>Herbal Collection</h3>
+              <p>Natural wellness blends</p>
+              <a href="#" class="cat-link">Shop Now →</a>
+            </div>
+          </div>
+          <div class="cat-card" data-aos="fade-up" data-aos-delay="200">
+            <div class="cat-card-media">
+              <img src="product.png" alt="Gift sets" />
+              <div class="cat-card-overlay"></div>
+            </div>
+            <div class="cat-card-body">
+              <span class="cat-tag">Gift</span>
+              <h3>Luxury Gift Sets</h3>
+              <p>Perfect for every occasion</p>
+              <a href="#" class="cat-link">Shop Now →</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Best Sellers -->
+    <section class="bestsellers">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">Bestsellers</div>
+          <h2 class="section-title">Fan Favorites</h2>
+        </div>
+        <div class="products-grid">
+          <div class="product-card" id="product-1">
+            <div class="product-img-wrap">
+              <img src="lifestyle.png" alt="Earl Grey Supreme" class="product-img" />
+              <div class="product-badge">Best Seller</div>
+              <div class="product-actions">
+                <button class="product-wishlist" aria-label="Wishlist">♡</button>
+                <button class="product-quick-add" onclick="addToCart(this)" data-name="Earl Grey Supreme">Add to Cart</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-category">Black Tea</div>
+              <h3 class="product-name">Earl Grey Supreme</h3>
+              <div class="product-rating">
+                <div class="stars">★★★★★</div>
+                <span class="review-count">(284)</span>
+              </div>
+              <div class="product-price">
+                <span class="price-current">$18.00</span>
+                <span class="price-variants">15 sachets</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" id="product-2">
+            <div class="product-img-wrap">
+              <img src="collection.png" alt="Himalayan Green" class="product-img" />
+              <div class="product-badge product-badge--new">New</div>
+              <div class="product-actions">
+                <button class="product-wishlist" aria-label="Wishlist">♡</button>
+                <button class="product-quick-add" onclick="addToCart(this)" data-name="Himalayan Green">Add to Cart</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-category">Green Tea</div>
+              <h3 class="product-name">Himalayan Green</h3>
+              <div class="product-rating">
+                <div class="stars">★★★★☆</div>
+                <span class="review-count">(157)</span>
+              </div>
+              <div class="product-price">
+                <span class="price-current">$22.00</span>
+                <span class="price-variants">15 sachets</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" id="product-3">
+            <div class="product-img-wrap">
+              <img src="hero.png" alt="Golden Chamomile" class="product-img" />
+              <div class="product-actions">
+                <button class="product-wishlist" aria-label="Wishlist">♡</button>
+                <button class="product-quick-add" onclick="addToCart(this)" data-name="Golden Chamomile">Add to Cart</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-category">Herbal Tea</div>
+              <h3 class="product-name">Golden Chamomile</h3>
+              <div class="product-rating">
+                <div class="stars">★★★★★</div>
+                <span class="review-count">(412)</span>
+              </div>
+              <div class="product-price">
+                <span class="price-current">$16.00</span>
+                <span class="price-variants">15 sachets</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="product-card" id="product-4">
+            <div class="product-img-wrap">
+              <img src="product.png" alt="Masala Chai" class="product-img" />
+              <div class="product-badge product-badge--sale">Sale</div>
+              <div class="product-actions">
+                <button class="product-wishlist" aria-label="Wishlist">♡</button>
+                <button class="product-quick-add" onclick="addToCart(this)" data-name="Masala Chai">Add to Cart</button>
+              </div>
+            </div>
+            <div class="product-info">
+              <div class="product-category">Chai</div>
+              <h3 class="product-name">Masala Chai Spice</h3>
+              <div class="product-rating">
+                <div class="stars">★★★★★</div>
+                <span class="review-count">(339)</span>
+              </div>
+              <div class="product-price">
+                <span class="price-current">$14.00</span>
+                <span class="price-original">$18.00</span>
+                <span class="price-variants">15 sachets</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="section-cta">
+          <a href="#" class="btn btn-outline">View All Products</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story Section -->
+    <section class="story-section" id="story">
+      <div class="story-inner">
+        <div class="story-visual">
+          <div class="story-img-main">
+            <img src="lifestyle.png" alt="Our story" />
+          </div>
+          <div class="story-img-accent">
+            <img src="collection.png" alt="Tea leaves" />
+          </div>
+          <div class="story-stat-card">
+            <div class="stat-num">25+</div>
+            <div class="stat-label">Years of Excellence</div>
+          </div>
+        </div>
+        <div class="story-content">
+          <div class="section-eyebrow">Our Story</div>
+          <h2 class="story-title">From Garden to<br><em>Your Cup</em></h2>
+          <p class="story-text">We started with a simple belief: that a truly great cup of tea could change your day. Founded in the Colorado mountains, we've spent decades building relationships with the world's finest tea gardens.</p>
+          <p class="story-text">Every tea we offer is sourced directly from growers who share our commitment to quality, sustainability, and the timeless art of tea cultivation. We believe in transparency — you'll always know exactly where your tea comes from.</p>
+          <div class="story-values">
+            <div class="value-item">
+              <div class="value-icon">🌿</div>
+              <div>
+                <strong>Whole Leaf Quality</strong>
+                <p>Never broken, never fannings. Only the finest whole leaves.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">🤝</div>
+              <div>
+                <strong>Direct Trade</strong>
+                <p>Fair prices, strong relationships, exceptional tea.</p>
+              </div>
+            </div>
+            <div class="value-item">
+              <div class="value-icon">♻️</div>
+              <div>
+                <strong>Sustainable Always</strong>
+                <p>Certified organic, compostable packaging, carbon conscious.</p>
+              </div>
+            </div>
+          </div>
+          <a href="#" class="btn btn-primary">Learn More About Us</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sustainability Section -->
+    <section class="sustainability" id="sustainability">
+      <div class="sustainability-bg">
+        <img src="hero.png" alt="sustainability" />
+        <div class="sust-overlay"></div>
+      </div>
+      <div class="container">
+        <div class="sust-content">
+          <div class="section-eyebrow" style="color: #a8d5a2;">Sustainability</div>
+          <h2 class="sust-title">Good for You,<br>Good for the Planet</h2>
+          <p class="sust-text">We believe that great tea and a healthy planet go hand in hand. That's why every decision we make considers our environmental impact.</p>
+          <div class="sust-stats">
+            <div class="sust-stat">
+              <div class="sust-num">100%</div>
+              <div class="sust-label">Compostable Packaging</div>
+            </div>
+            <div class="sust-stat">
+              <div class="sust-num">50+</div>
+              <div class="sust-label">Partner Gardens</div>
+            </div>
+            <div class="sust-stat">
+              <div class="sust-num">B Corp</div>
+              <div class="sust-label">Certified Company</div>
+            </div>
+          </div>
+          <a href="#" class="btn btn-light">Our Commitments</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">Reviews</div>
+          <h2 class="section-title">What Tea Lovers Say</h2>
+          <div class="overall-rating">
+            <div class="stars big-stars">★★★★★</div>
+            <span>4.9 out of 5 from 12,000+ reviews</span>
+          </div>
+        </div>
+        <div class="testimonials-grid">
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"The Earl Grey Supreme is unlike anything I've tasted before. The bergamot is perfectly balanced — not too overwhelming. This is my morning ritual now."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">S</div>
+              <div>
+                <strong>Sarah M.</strong>
+                <span>Verified Buyer · Colorado</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card testimonial-card--featured">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"I've been a tea lover for 20 years and Two Leaves is simply on another level. The freshness, the quality, the packaging — everything is exquisite. Worth every penny."</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">J</div>
+              <div>
+                <strong>James T.</strong>
+                <span>Verified Buyer · New York</span>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial-card">
+            <div class="testimonial-stars">★★★★★</div>
+            <p class="testimonial-text">"The Masala Chai is pure magic. I make it with oat milk every morning and it's honestly better than most chai lattes I've had at cafés. Absolutely love it!"</p>
+            <div class="testimonial-author">
+              <div class="author-avatar">P</div>
+              <div>
+                <strong>Priya K.</strong>
+                <span>Verified Buyer · California</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gift Section -->
+    <section class="gift-section">
+      <div class="container">
+        <div class="gift-inner">
+          <div class="gift-content">
+            <div class="section-eyebrow">Gift Giving</div>
+            <h2 class="gift-title">Give the Gift<br>of Great Tea</h2>
+            <p class="gift-text">Beautifully curated gift sets for every tea lover in your life. Each one arrives in our signature packaging with a personalised note.</p>
+            <div class="gift-features">
+              <div class="gift-feat">✓ Complimentary gift wrapping</div>
+              <div class="gift-feat">✓ Personalized message cards</div>
+              <div class="gift-feat">✓ Free shipping on gifts over $50</div>
+              <div class="gift-feat">✓ Delivered in 2-3 business days</div>
+            </div>
+            <a href="#" class="btn btn-primary">Shop Gift Sets</a>
+          </div>
+          <div class="gift-visual">
+            <img src="product.png" alt="Tea gift sets" />
+            <div class="gift-accent-card">
+              <div class="gift-accent-icon">🎁</div>
+              <div>
+                <strong>Gift Ready</strong>
+                <span>Beautiful packaging included</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter">
+      <div class="container">
+        <div class="newsletter-inner">
+          <div class="newsletter-leaf nl-leaf-1">🍃</div>
+          <div class="newsletter-leaf nl-leaf-2">🍃</div>
+          <div class="section-eyebrow" style="color: #c4e0c0;">Join the Community</div>
+          <h2 class="newsletter-title">Steep Yourself in<br><em>Tea Knowledge</em></h2>
+          <p class="newsletter-sub">Get brewing tips, new arrivals, exclusive deals, and stories from our tea gardens delivered to your inbox.</p>
+          <form class="newsletter-form" id="newsletterForm" onsubmit="handleNewsletter(event)">
+            <div class="newsletter-input-wrap">
+              <input type="email" id="emailInput" placeholder="Enter your email address" class="newsletter-input" required />
+              <button type="submit" class="btn btn-primary newsletter-btn">Subscribe</button>
+            </div>
+            <div class="newsletter-success" id="newsletterSuccess">🍃 Welcome to the community! Check your inbox.</div>
+            <p class="newsletter-disclaimer">By subscribing, you agree to our Privacy Policy. Unsubscribe anytime.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Blog / Journal -->
+    <section class="journal" id="blog">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-eyebrow">The Tea Journal</div>
+          <h2 class="section-title">Stories from the Garden</h2>
+        </div>
+        <div class="journal-grid">
+          <article class="journal-card journal-card--featured">
+            <div class="journal-img">
+              <img src="lifestyle.png" alt="The Art of Brewing" />
+              <div class="journal-tag">Brewing Guide</div>
+            </div>
+            <div class="journal-body">
+              <div class="journal-date">June 10, 2026</div>
+              <h3 class="journal-title">The Perfect Cup: A Complete Guide to Brewing Loose Leaf Tea</h3>
+              <p class="journal-excerpt">Temperature, time, and technique — discover the three pillars of a transcendent cup of tea. Our master blender shares his secrets...</p>
+              <a href="#" class="journal-link">Read More →</a>
+            </div>
+          </article>
+          <article class="journal-card">
+            <div class="journal-img">
+              <img src="collection.png" alt="Tea Regions" />
+              <div class="journal-tag">Origins</div>
+            </div>
+            <div class="journal-body">
+              <div class="journal-date">May 28, 2026</div>
+              <h3 class="journal-title">Exploring Darjeeling: The Champagne of Teas</h3>
+              <p class="journal-excerpt">Journey with us to the misty foothills of the Himalayas where some of the world's finest teas are grown...</p>
+              <a href="#" class="journal-link">Read More →</a>
+            </div>
+          </article>
+          <article class="journal-card">
+            <div class="journal-img">
+              <img src="hero.png" alt="Health Benefits" />
+              <div class="journal-tag">Wellness</div>
+            </div>
+            <div class="journal-body">
+              <div class="journal-date">May 15, 2026</div>
+              <h3 class="journal-title">5 Teas That Support Your Wellness Routine</h3>
+              <p class="journal-excerpt">From adaptogenic herbs to antioxidant-rich greens, discover how the right tea can support your daily wellness...</p>
+              <a href="#" class="journal-link">Read More →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <span class="logo-icon-lg">🍃</span>
+              <div>
+                <div class="footer-logo-title">Two Leaves</div>
+                <div class="footer-logo-sub">& a bud tea</div>
+              </div>
+            </div>
+            <p class="footer-tagline">Premium artisan tea, ethically sourced from the world's finest gardens since 1999.</p>
+            <div class="footer-social">
+              <a href="#" class="social-link" aria-label="Instagram">
+                <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Facebook">
+                <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              </a>
+              <a href="#" class="social-link" aria-label="Pinterest">
+                <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.627 0-12 5.372-12 12 0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.163 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.632-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12.001 24c6.627 0 12-5.373 12-12C24 5.372 18.627 0 12 0z"/></svg>
+              </a>
+            </div>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col-title">Shop</h4>
+            <ul>
+              <li><a href="#">All Teas</a></li>
+              <li><a href="#">Green Tea</a></li>
+              <li><a href="#">Black Tea</a></li>
+              <li><a href="#">Herbal & Wellness</a></li>
+              <li><a href="#">Chai Collection</a></li>
+              <li><a href="#">Matcha</a></li>
+              <li><a href="#">Gift Sets</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col-title">Company</h4>
+            <ul>
+              <li><a href="#">Our Story</a></li>
+              <li><a href="#">Sustainability</a></li>
+              <li><a href="#">Tea Journal</a></li>
+              <li><a href="#">In the Press</a></li>
+              <li><a href="#">Wholesale</a></li>
+              <li><a href="#">Careers</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-col-title">Help</h4>
+            <ul>
+              <li><a href="#">FAQ</a></li>
+              <li><a href="#">Brewing Guide</a></li>
+              <li><a href="#">Shipping & Returns</a></li>
+              <li><a href="#">Track Order</a></li>
+              <li><a href="#">Contact Us</a></li>
+              <li><a href="#">Subscription</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <div class="footer-bottom-inner">
+          <p>© 2026 Two Leaves Tea. All rights reserved.</p>
+          <div class="footer-legal">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Accessibility</a>
+          </div>
+          <div class="payment-icons">
+            <span class="payment-icon">VISA</span>
+            <span class="payment-icon">MC</span>
+            <span class="payment-icon">AMEX</span>
+            <span class="payment-icon">PayPal</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Cart Sidebar -->
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3>Your Cart <span class="cart-item-count" id="cartItemCount">3</span></h3>
+      <button class="cart-close" id="cartClose" aria-label="Close cart">✕</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <div class="cart-item">
+        <img src="lifestyle.png" alt="Earl Grey Supreme" class="cart-item-img" />
+        <div class="cart-item-info">
+          <div class="cart-item-name">Earl Grey Supreme</div>
+          <div class="cart-item-details">15 sachets</div>
+          <div class="cart-item-price">$18.00</div>
+        </div>
+        <div class="cart-item-qty">
+          <button onclick="changeQty(this, -1)">−</button>
+          <span class="qty-value">1</span>
+          <button onclick="changeQty(this, 1)">+</button>
+        </div>
+      </div>
+      <div class="cart-item">
+        <img src="collection.png" alt="Himalayan Green" class="cart-item-img" />
+        <div class="cart-item-info">
+          <div class="cart-item-name">Himalayan Green</div>
+          <div class="cart-item-details">15 sachets</div>
+          <div class="cart-item-price">$22.00</div>
+        </div>
+        <div class="cart-item-qty">
+          <button onclick="changeQty(this, -1)">−</button>
+          <span class="qty-value">2</span>
+          <button onclick="changeQty(this, 1)">+</button>
+        </div>
+      </div>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-subtotal">
+        <span>Subtotal</span>
+        <span id="cartTotal">$62.00</span>
+      </div>
+      <p class="cart-shipping-note">🚚 Free shipping on orders over $50</p>
+      <button class="btn btn-primary btn-full">Checkout</button>
+      <button class="btn btn-outline btn-full" onclick="closeCart()">Continue Shopping</button>
+    </div>
+  </div>
+  <div class="cart-overlay" id="cartOverlay" onclick="closeCart()"></div>
+
+  <!-- Toast notification -->
+  <div class="toast" id="toast"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
